@@ -1,0 +1,2 @@
+Esse aplicativo envia dados para um servidor feito com nodejs e ele encaminha para uma página web via socket.
+Na página você pode enviar dados da página para o servidor e o servidor encaminha para o aplicativo
